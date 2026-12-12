@@ -698,3 +698,8 @@ button {
   .profile-button { padding:8px; }
   .profile-button-label { display:none; }
 }
+html,
+body {
+  touch-action: pan-x pan-y;
+  overscroll-behavior: none;
+}
