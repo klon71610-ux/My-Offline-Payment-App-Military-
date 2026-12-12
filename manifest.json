@@ -1,0 +1,15 @@
+
+{
+  "id": "./",
+  "name": "PAYMENT CALCULATOR - MILITARY EDITION",
+  "short_name": "PAYMENTS",
+  "description": "Автономний калькулятор виплат",
+  "lang": "uk",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#171c17",
+  "theme_color": "#66764b"
+}
+
