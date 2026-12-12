@@ -35,3 +35,16 @@ MY OFFLINE PAYMENT APP — MILITARY EDITION
 5. Для офлайн-режиму спочатку відкрийте застосунок з інтернетом, щоб Service Worker закешував файли.
 
 Це PWA, а не APK: встановлення виконується без Google Play. Для входу та хмарної синхронізації потрібен інтернет; локальний календар зберігається на пристрої.
+
+ANDROID APK (БЕЗ ANDROID STUDIO НА ТВОЄМУ ПРИСТРОЇ)
+1. У корені GitHub-репозиторію мають бути package.json, capacitor.config.json, папка scripts та .github/workflows/build-android-apk.yml.
+2. Завантаж ці файли разом з оновленими index.html і service-worker.js у гілку main.
+3. GitHub → Actions → Build Android APK. Якщо workflow запустився автоматично після push, дочекайся завершення.
+4. Відкрий успішний запуск workflow → Artifacts → my-offline-payment-app-android-debug та завантаж APK.
+5. Це тестова debug-збірка. Для майбутніх оновлень, які встановлюються поверх попередньої версії без видалення, окремо налаштуємо постійний ключ підпису через GitHub Secrets.
+
+ВАЖЛИВО ПРО APK
+- Для APK Supabase JS SDK копіюється локально в пакет застосунку; для веб-PWA залишається чинне CDN-підключення.
+- Авторизація та хмарна синхронізація все одно потребують інтернету.
+- Дані платежів залишаються локально доступними через IndexedDB.
+- Не додавайте service_role/secret key до репозиторію.

@@ -1,6 +1,6 @@
 "use strict";
 
-const CACHE_NAME = "payment-calculator-military-v8";
+const CACHE_NAME = "payment-calculator-military-v9";
 
 const FILES = [
   "./",
