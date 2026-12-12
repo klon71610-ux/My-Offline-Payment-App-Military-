@@ -15,10 +15,15 @@ on:
       - 'supabase-config.js'
       - 'manifest.json'
       - 'service-worker.js'
+      - 'icon-192.png'
+      - 'icon-512.png'
       - 'package.json'
       - 'capacitor.config.json'
       - 'scripts/**'
       - '.github/workflows/build-android-apk.yml'
+
+permissions:
+  contents: read
 
 jobs:
   build:
@@ -32,13 +37,12 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 22
-          cache: npm
 
       - name: Setup Java
         uses: actions/setup-java@v4
         with:
           distribution: temurin
-          java-version: 21
+          java-version: '21'
 
       - name: Install dependencies
         run: npm install --no-audit --no-fund
