@@ -1,0 +1,17 @@
+{
+  "name": "my-offline-payment-app-military",
+  "version": "1.0.0",
+  "private": true,
+  "description": "My Offline Payment App — Military Edition",
+  "scripts": {
+    "prepare:android": "node scripts/prepare-android.mjs"
+  },
+  "dependencies": {
+    "@capacitor/android": "7.4.3",
+    "@capacitor/core": "7.4.3",
+    "@supabase/supabase-js": "2.57.4"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "7.4.3"
+  }
+}
